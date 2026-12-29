@@ -1,3 +1,4 @@
+<img width="1000" height="1040" alt="25493" src="https://github.com/user-attachments/assets/143ee1ff-483d-4a48-ba6b-196c4cf8a51f" />
 # Androi
 Führe iOS auf deinem Android-Smartphone in einer normalen App aus. Kein Root, kein Emulator. Geschrieben in Rust.
 p abgerufen	GPL-2.0 oder höher bzw. LGPL-3.0 oder höher, reims-vgpu und metal2vulkan ; GPL-3.0 (iDroid)
